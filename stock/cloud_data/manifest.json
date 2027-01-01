@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T17:55:06.377940+00:00",
+  "updatedAt": "2027-01-01T02:54:49.045757+00:00",
   "sharedArchive": true,
   "chatgptReadable": true,
   "minuteSource": "Yahoo recent archive; Alpaca when repository credentials are configured; stored validated SIP analysis is merged into statistics summaries",
@@ -22,12 +22,12 @@
   ],
   "symbols": {
     "QQQ": {
-      "bars": 79427,
+      "bars": 79797,
       "tradingDays": 86,
       "earliestTradingDate": "2026-08-31",
       "latestTradingDate": "2026-12-31",
       "firstTs": 1788166560000,
-      "lastTs": 1798739683000,
+      "lastTs": 1798765185000,
       "premarketDays": 467,
       "completePremarketDays": 53,
       "dailyHistoryDays": 1003,
@@ -78,20 +78,20 @@
         {
           "month": "2026-12",
           "path": "cloud_data/minutes/QQQ/2026-12.jsonl",
-          "bars": 19636,
+          "bars": 20006,
           "tradingDays": 22,
           "firstTs": 1796115600000,
-          "lastTs": 1798739683000
+          "lastTs": 1798765185000
         }
       ]
     },
     "SOXX": {
-      "bars": 71906,
+      "bars": 72225,
       "tradingDays": 86,
       "earliestTradingDate": "2026-08-31",
       "latestTradingDate": "2026-12-31",
       "firstTs": 1788166860000,
-      "lastTs": 1798739683000,
+      "lastTs": 1798765191000,
       "premarketDays": 86,
       "completePremarketDays": 0,
       "dailyHistoryDays": 1003,
@@ -140,20 +140,20 @@
         {
           "month": "2026-12",
           "path": "cloud_data/minutes/SOXX/2026-12.jsonl",
-          "bars": 18426,
+          "bars": 18745,
           "tradingDays": 22,
           "firstTs": 1796115600000,
-          "lastTs": 1798739683000
+          "lastTs": 1798765191000
         }
       ]
     },
     "SNDK": {
-      "bars": 78858,
+      "bars": 79285,
       "tradingDays": 86,
       "earliestTradingDate": "2026-08-31",
       "latestTradingDate": "2026-12-31",
       "firstTs": 1788166560000,
-      "lastTs": 1798739686000,
+      "lastTs": 1798765199000,
       "premarketDays": 86,
       "completePremarketDays": 48,
       "dailyHistoryDays": 473,
@@ -202,20 +202,20 @@
         {
           "month": "2026-12",
           "path": "cloud_data/minutes/SNDK/2026-12.jsonl",
-          "bars": 20544,
+          "bars": 20971,
           "tradingDays": 22,
           "firstTs": 1796115600000,
-          "lastTs": 1798739686000
+          "lastTs": 1798765199000
         }
       ]
     },
     "MU": {
-      "bars": 81149,
+      "bars": 81575,
       "tradingDays": 87,
       "earliestTradingDate": "2026-08-31",
       "latestTradingDate": "2026-12-31",
       "firstTs": 1788166560000,
-      "lastTs": 1798739688000,
+      "lastTs": 1798765198000,
       "premarketDays": 86,
       "completePremarketDays": 55,
       "dailyHistoryDays": 1003,
@@ -264,20 +264,20 @@
         {
           "month": "2026-12",
           "path": "cloud_data/minutes/MU/2026-12.jsonl",
-          "bars": 20536,
+          "bars": 20962,
           "tradingDays": 23,
           "firstTs": 1796115600000,
-          "lastTs": 1798739688000
+          "lastTs": 1798765198000
         }
       ]
     },
     "TSM": {
-      "bars": 67984,
+      "bars": 68299,
       "tradingDays": 86,
       "earliestTradingDate": "2026-08-31",
       "latestTradingDate": "2026-12-31",
       "firstTs": 1788166560000,
-      "lastTs": 1798739690000,
+      "lastTs": 1798765195000,
       "premarketDays": 86,
       "completePremarketDays": 0,
       "dailyHistoryDays": 1003,
@@ -326,20 +326,20 @@
         {
           "month": "2026-12",
           "path": "cloud_data/minutes/TSM/2026-12.jsonl",
-          "bars": 17504,
+          "bars": 17819,
           "tradingDays": 22,
           "firstTs": 1796115600000,
-          "lastTs": 1798739690000
+          "lastTs": 1798765195000
         }
       ]
     },
     "NVDA": {
-      "bars": 80866,
+      "bars": 81292,
       "tradingDays": 86,
       "earliestTradingDate": "2026-08-31",
       "latestTradingDate": "2026-12-31",
       "firstTs": 1788166560000,
-      "lastTs": 1798739692000,
+      "lastTs": 1798765198000,
       "premarketDays": 86,
       "completePremarketDays": 54,
       "dailyHistoryDays": 1003,
@@ -388,20 +388,20 @@
         {
           "month": "2026-12",
           "path": "cloud_data/minutes/NVDA/2026-12.jsonl",
-          "bars": 20531,
+          "bars": 20957,
           "tradingDays": 22,
           "firstTs": 1796115600000,
-          "lastTs": 1798739692000
+          "lastTs": 1798765198000
         }
       ]
     },
     "AMD": {
-      "bars": 75409,
+      "bars": 75741,
       "tradingDays": 86,
       "earliestTradingDate": "2026-08-31",
       "latestTradingDate": "2026-12-31",
       "firstTs": 1788166560000,
-      "lastTs": 1798739694000,
+      "lastTs": 1798765194000,
       "premarketDays": 86,
       "completePremarketDays": 7,
       "dailyHistoryDays": 1003,
@@ -450,20 +450,20 @@
         {
           "month": "2026-12",
           "path": "cloud_data/minutes/AMD/2026-12.jsonl",
-          "bars": 18609,
+          "bars": 18941,
           "tradingDays": 22,
           "firstTs": 1796115600000,
-          "lastTs": 1798739694000
+          "lastTs": 1798765194000
         }
       ]
     },
     "AVGO": {
-      "bars": 73290,
+      "bars": 73597,
       "tradingDays": 86,
       "earliestTradingDate": "2026-08-31",
       "latestTradingDate": "2026-12-31",
       "firstTs": 1788166560000,
-      "lastTs": 1798739692000,
+      "lastTs": 1798765163000,
       "premarketDays": 86,
       "completePremarketDays": 11,
       "dailyHistoryDays": 1003,
@@ -512,20 +512,20 @@
         {
           "month": "2026-12",
           "path": "cloud_data/minutes/AVGO/2026-12.jsonl",
-          "bars": 17469,
+          "bars": 17776,
           "tradingDays": 22,
           "firstTs": 1796115600000,
-          "lastTs": 1798739692000
+          "lastTs": 1798765163000
         }
       ]
     },
     "INTC": {
-      "bars": 79719,
+      "bars": 80088,
       "tradingDays": 86,
       "earliestTradingDate": "2026-08-31",
       "latestTradingDate": "2026-12-31",
       "firstTs": 1788166560000,
-      "lastTs": 1798739697000,
+      "lastTs": 1798765196000,
       "premarketDays": 86,
       "completePremarketDays": 29,
       "dailyHistoryDays": 1003,
@@ -574,20 +574,20 @@
         {
           "month": "2026-12",
           "path": "cloud_data/minutes/INTC/2026-12.jsonl",
-          "bars": 19304,
+          "bars": 19673,
           "tradingDays": 22,
           "firstTs": 1796115600000,
-          "lastTs": 1798739697000
+          "lastTs": 1798765196000
         }
       ]
     },
     "MRVL": {
-      "bars": 71120,
+      "bars": 71387,
       "tradingDays": 86,
       "earliestTradingDate": "2026-08-31",
       "latestTradingDate": "2026-12-31",
       "firstTs": 1788166560000,
-      "lastTs": 1798739640000,
+      "lastTs": 1798765172000,
       "premarketDays": 86,
       "completePremarketDays": 7,
       "dailyHistoryDays": 1003,
@@ -636,20 +636,20 @@
         {
           "month": "2026-12",
           "path": "cloud_data/minutes/MRVL/2026-12.jsonl",
-          "bars": 16213,
+          "bars": 16480,
           "tradingDays": 22,
           "firstTs": 1796115600000,
-          "lastTs": 1798739640000
+          "lastTs": 1798765172000
         }
       ]
     },
     "DELL": {
-      "bars": 59413,
+      "bars": 59666,
       "tradingDays": 86,
       "earliestTradingDate": "2026-08-31",
       "latestTradingDate": "2026-12-31",
       "firstTs": 1788166620000,
-      "lastTs": 1798739695000,
+      "lastTs": 1798765041000,
       "premarketDays": 86,
       "completePremarketDays": 0,
       "dailyHistoryDays": 1003,
@@ -698,20 +698,20 @@
         {
           "month": "2026-12",
           "path": "cloud_data/minutes/DELL/2026-12.jsonl",
-          "bars": 15303,
+          "bars": 15556,
           "tradingDays": 22,
           "firstTs": 1796115600000,
-          "lastTs": 1798739695000
+          "lastTs": 1798765041000
         }
       ]
     },
     "TSLA": {
-      "bars": 78287,
+      "bars": 78685,
       "tradingDays": 86,
       "earliestTradingDate": "2026-08-31",
       "latestTradingDate": "2026-12-31",
       "firstTs": 1788166620000,
-      "lastTs": 1798739704000,
+      "lastTs": 1798765190000,
       "premarketDays": 86,
       "completePremarketDays": 20,
       "dailyHistoryDays": 1003,
@@ -760,10 +760,10 @@
         {
           "month": "2026-12",
           "path": "cloud_data/minutes/TSLA/2026-12.jsonl",
-          "bars": 19247,
+          "bars": 19645,
           "tradingDays": 22,
           "firstTs": 1796115600000,
-          "lastTs": 1798739704000
+          "lastTs": 1798765190000
         }
       ]
     }
